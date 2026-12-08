@@ -1,0 +1,214 @@
+{
+ "ko": {
+  "nav": [
+   "개요",
+   "개인정보처리방침",
+   "이용약관",
+   "고객 지원",
+   "계정·데이터 삭제"
+  ],
+  "tag": "코어를 지키는 네온 SF 타워 디펜스",
+  "intro": "코어 오버드라이브(Core Overdrive)의 개인정보처리방침, 이용약관, 고객 지원, 계정·데이터 삭제 안내입니다.",
+  "date": "시행일: 2026년 12월 8일",
+  "contact": "문의",
+  "skip": "본문으로 건너뛰기",
+  "privacy": [
+   [
+    "운영자와 적용 범위",
+    "대한민국의 넥스트 스튜디오(Next Studio)가 코어 오버드라이브(Core Overdrive, com.osj.coreoverdrive)를 운영합니다. 이 방침은 Android·iOS 앱과 이 지원 웹사이트에 적용됩니다. 개인정보 문의: dhalska2@gmail.com."
+   ],
+   [
+    "기기에 저장되는 정보",
+    "게임 설정(사운드·화면 등), 진행 중인 전투의 이어하기 정보, 서버에 아직 보내지 못한 기록은 기기에 저장됩니다. 로그인 세션 정보는 기기의 보안 저장소(Android Keystore·iOS Keychain)에만 보관합니다."
+   ],
+   [
+    "계정과 게임 기록",
+    "앱을 처음 실행하면 화면 표시 없이 익명(게스트) 계정이 자동으로 만들어져 로그인 없이 바로 플레이할 수 있습니다. 이 계정의 식별자로 전투 결과·기록, 골드·보석 등 게임 재화 잔액, 영구 강화·연구·모듈·보상 상자 기록을 Supabase 서버에 저장해 부정 이용을 막고 진행을 보존합니다. Android에서 Google로, iOS에서 Apple로 로그인해 계정을 연동하면 로그인 제공자가 전달하는 계정 식별자와 이메일 주소가 함께 저장되어 기기 변경 후에도 이어서 플레이할 수 있습니다."
+   ],
+   [
+    "알림",
+    "알림을 허용하면 연구 완료 등 게임 알림을 보내기 위해 기기의 푸시 토큰(Firebase Cloud Messaging)과 알림 설정을 서버에 저장합니다. 알림을 거부하거나 끄면 토큰을 사용하지 않으며 게임 기능은 그대로 이용할 수 있습니다."
+   ],
+   [
+    "광고·결제·추적",
+    "현재 버전에는 광고와 인앱 결제가 없으며, 광고 ID를 사용하거나 다른 앱·웹사이트에 걸쳐 이용자를 추적하지 않습니다. 광고나 결제를 도입하면 이 방침을 먼저 갱신합니다."
+   ],
+   [
+    "제공업체와 국외 처리",
+    "Supabase(계정·게임 기록·재화 서버), Google Firebase(푸시 알림), Google 및 Apple(로그인), Gmail(문의), GitHub Pages(웹 호스팅)를 이용합니다. 이 제공업체들은 대한민국 외 국가에서도 정보를 처리할 수 있습니다."
+   ],
+   [
+    "보유와 삭제",
+    "기기의 정보는 앱 저장 공간을 지우거나 앱을 삭제할 때까지 남습니다. 서버의 계정·게임 기록·재화 정보는 계정을 삭제할 때까지 보관하며, '계정·데이터 삭제' 페이지의 안내에 따라 dhalska2@gmail.com로 요청하면 삭제합니다. 법령상 보관이 필요한 기록은 해당 기간 동안 보관될 수 있습니다."
+   ],
+   [
+    "이용자의 권리",
+    "열람, 정정, 삭제, 처리 제한 또는 동의 철회를 이메일로 요청할 수 있습니다. 요청 처리에는 본인 확인이 필요할 수 있습니다."
+   ],
+   [
+    "아동과 보안",
+    "이 서비스는 만 14세 미만 아동을 대상으로 하지 않으며 해당 아동의 개인정보를 알면서 수집하지 않습니다. 전송 구간 암호화(HTTPS)와 접근 제한 등 합리적인 보호 조치를 취하지만 완전한 보안을 보장하지는 않습니다."
+   ],
+   [
+    "변경",
+    "이 방침을 변경하면 이 페이지에 시행일과 함께 게시합니다."
+   ]
+  ],
+  "terms": [
+   [
+    "서비스",
+    "코어 오버드라이브는 넥스트 스튜디오가 제공하는 무료 모바일 게임입니다. 게임 내용과 기능은 업데이트로 바뀔 수 있습니다."
+   ],
+   [
+    "게임 재화와 기록",
+    "골드·보석 등 게임 재화와 아이템은 게임 안에서만 쓰이며 현금 가치가 없고 환전·양도할 수 없습니다. 기록과 잔액은 서버 기록을 기준으로 합니다."
+   ],
+   [
+    "금지 행위",
+    "부정 프로그램, 데이터 변조, 서버 공격, 버그 악용 등 공정한 이용을 해치는 행위를 금지하며, 확인되면 기록 초기화나 이용 제한을 할 수 있습니다."
+   ],
+   [
+    "책임의 한계",
+    "서비스는 있는 그대로 제공되며, 관련 법령이 허용하는 범위에서 서비스 중단이나 데이터 손실로 인한 간접 손해에 대해 책임을 지지 않습니다."
+   ],
+   [
+    "문의",
+    "약관에 관한 문의는 dhalska2@gmail.com로 보내 주세요."
+   ]
+  ],
+  "support": [
+   [
+    "문의 방법",
+    "게임 이용 중 문제나 의견은 dhalska2@gmail.com로 보내 주세요. 기기 모델, OS 버전, 앱 버전, 문제가 생긴 상황을 함께 적어 주시면 빠르게 확인할 수 있습니다."
+   ],
+   [
+    "기기 변경과 이어하기",
+    "Android는 Google, iOS는 Apple 로그인으로 계정을 연동해 두면 기기를 바꾸거나 앱을 다시 설치해도 이어서 플레이할 수 있습니다. 게스트 상태에서 앱을 삭제하면 진행을 복구하지 못할 수 있습니다."
+   ],
+   [
+    "네트워크",
+    "서버에 연결되지 않아도 전투는 계속 진행되며, 기록은 연결되면 다시 전송됩니다."
+   ]
+  ],
+  "delete-account": [
+   [
+    "이메일로 삭제 요청",
+    "제목에 'Core Overdrive Data Deletion'을 적어 dhalska2@gmail.com로 요청하세요. 게임 안 계정 화면에 표시되는 계정 ID나 연동한 로그인 이메일을 함께 적어 주시면 본인 확인에 도움이 됩니다. 게스트·연동 계정, 게임 기록, 재화, 영구 강화·연구·모듈·상자 기록, 푸시 토큰 등 이 게임의 서버 데이터가 삭제됩니다. Google·Apple 계정 자체나 다른 게임의 데이터는 삭제되지 않습니다."
+   ],
+   [
+    "기기 데이터 삭제",
+    "Android에서는 시스템 설정에서 이 앱의 저장 공간을 삭제하거나 앱을 삭제하고, iOS에서는 앱을 삭제하세요. 삭제한 기록은 복구할 수 없습니다."
+   ],
+   [
+    "처리 기간과 예외",
+    "본인 확인을 위한 최소한의 정보를 요청할 수 있으며, 적용 법령이 정한 기간 내에 처리합니다. 법적으로 보관해야 하는 기록은 삭제 대상에서 제외될 수 있습니다."
+   ]
+  ]
+ },
+ "en": {
+  "nav": [
+   "Overview",
+   "Privacy Policy",
+   "Terms of Use",
+   "Support",
+   "Delete Account & Data"
+  ],
+  "tag": "A neon sci-fi tower defense where you guard the core",
+  "intro": "Privacy policy, terms of use, support and account/data deletion for Core Overdrive.",
+  "date": "Effective date: December 8, 2026",
+  "contact": "Contact",
+  "skip": "Skip to content",
+  "privacy": [
+   [
+    "Operator and scope",
+    "Core Overdrive (com.osj.coreoverdrive) is operated by Next Studio in the Republic of Korea. This policy covers the Android and iOS apps and this support website. Privacy inquiries: dhalska2@gmail.com."
+   ],
+   [
+    "Information stored on your device",
+    "Game settings (sound, display, etc.), data for resuming an ongoing battle, and records not yet sent to the server are stored on your device. Sign-in session data is kept only in the device's secure storage (Android Keystore / iOS Keychain)."
+   ],
+   [
+    "Account and game records",
+    "On first launch an anonymous (guest) account is created silently so you can play without signing in. Using that account's identifier, battle results and records, in-game currency balances (gold, gems), and permanent upgrade, research, module and reward chest records are stored on Supabase servers to prevent cheating and preserve progress. If you link your account with Google (Android) or Apple (iOS), the account identifier and email address provided by that sign-in provider are also stored so you can continue on another device."
+   ],
+   [
+    "Notifications",
+    "If you allow notifications, your device's push token (Firebase Cloud Messaging) and notification preferences are stored on the server to send game notifications such as research completion. If you deny or turn off notifications, the token is not used and all game features still work."
+   ],
+   [
+    "Ads, payments and tracking",
+    "The current version has no ads and no in-app purchases, does not use the advertising ID, and does not track you across other apps or websites. We will update this policy before introducing ads or payments."
+   ],
+   [
+    "Providers and international processing",
+    "We use Supabase (account, game record and currency servers), Google Firebase (push notifications), Google and Apple (sign-in), Gmail (inquiries) and GitHub Pages (web hosting). These providers may process information outside the Republic of Korea."
+   ],
+   [
+    "Retention and deletion",
+    "Information on your device remains until you clear the app's storage or uninstall it. Account, game record and currency data on the server are kept until the account is deleted, and are deleted when you request it at dhalska2@gmail.com as described on the Delete Account & Data page. Records that must be kept by law may be retained for the required period."
+   ],
+   [
+    "Your rights",
+    "You can request access, correction, deletion, restriction of processing or withdrawal of consent by email. We may need to verify your identity."
+   ],
+   [
+    "Children and security",
+    "This service is not directed to children under 14 and we do not knowingly collect their personal information. We use reasonable safeguards such as encryption in transit (HTTPS) and access controls, but cannot guarantee complete security."
+   ],
+   [
+    "Changes",
+    "If we change this policy, we will post it on this page with a new effective date."
+   ]
+  ],
+  "terms": [
+   [
+    "Service",
+    "Core Overdrive is a free mobile game provided by Next Studio. Game content and features may change through updates."
+   ],
+   [
+    "In-game currency and records",
+    "Gold, gems and items are usable only in the game, have no cash value and cannot be exchanged or transferred. Server records are authoritative for progress and balances."
+   ],
+   [
+    "Prohibited conduct",
+    "Cheating tools, data tampering, attacks on the server, exploiting bugs and other conduct that harms fair play are prohibited and may result in record resets or restrictions."
+   ],
+   [
+    "Limitation of liability",
+    "The service is provided as is. To the extent permitted by law, we are not liable for indirect damages from service interruption or data loss."
+   ],
+   [
+    "Contact",
+    "Send questions about these terms to dhalska2@gmail.com."
+   ]
+  ],
+  "support": [
+   [
+    "How to contact us",
+    "Email dhalska2@gmail.com with problems or feedback. Please include your device model, OS version, app version and what happened."
+   ],
+   [
+    "Changing devices",
+    "Link your account with Google (Android) or Apple (iOS) to continue on a new device or after reinstalling. If you uninstall while playing as a guest, your progress may not be recoverable."
+   ],
+   [
+    "Network",
+    "Battles continue even without a server connection, and records are sent again when the connection returns."
+   ]
+  ],
+  "delete-account": [
+   [
+    "Request deletion by email",
+    "Email dhalska2@gmail.com with the subject 'Core Overdrive Data Deletion'. Including the account ID shown on the in-game account screen or your linked sign-in email helps us verify you. This deletes this game's server data: guest and linked accounts, game records, currency, permanent upgrade, research, module and chest records, and push tokens. Your Google or Apple account itself and other games' data are not deleted."
+   ],
+   [
+    "Delete data on your device",
+    "On Android, clear this app's storage in system settings or uninstall the app; on iOS, delete the app. Deleted records cannot be recovered."
+   ],
+   [
+    "Processing time and exceptions",
+    "We may ask for minimal information to verify your identity and will process requests within the period required by applicable law. Records that must be kept by law may be excluded."
+   ]
+  ]
+ }
+}
