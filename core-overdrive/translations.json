@@ -23,7 +23,7 @@
    ],
    [
     "계정과 게임 기록",
-    "앱을 처음 실행하면 화면 표시 없이 익명(게스트) 계정이 자동으로 만들어져 로그인 없이 바로 플레이할 수 있습니다. 이 계정의 식별자로 전투 결과·기록, 골드·보석 등 게임 재화 잔액, 영구 강화·연구·모듈·보상 상자 기록을 Supabase 서버에 저장해 부정 이용을 막고 진행을 보존합니다. Android에서 Google로, iOS에서 Apple로 로그인해 계정을 연동하면 로그인 제공자가 전달하는 계정 식별자와 이메일 주소가 함께 저장되어 기기 변경 후에도 이어서 플레이할 수 있습니다."
+    "앱을 처음 실행하면 화면 표시 없이 익명(게스트) 계정이 자동으로 만들어져 로그인 없이 바로 플레이할 수 있습니다. 이 계정의 식별자로 전투 결과·기록, 골드·보석 등 게임 재화 잔액, 영구 강화·연구·모듈·보상 상자 기록을 Supabase 서버에 저장해 부정 이용을 막고 진행을 보존합니다. Android에서 Google로, iOS에서 Apple로 로그인해 계정을 연동하면 로그인 제공자가 전달하는 계정 식별자, 이름, 이메일 주소가 함께 저장되어 기기 변경 후에도 이어서 플레이할 수 있습니다."
    ],
    [
     "알림",
@@ -129,7 +129,7 @@
    ],
    [
     "Account and game records",
-    "On first launch an anonymous (guest) account is created silently so you can play without signing in. Using that account's identifier, battle results and records, in-game currency balances (gold, gems), and permanent upgrade, research, module and reward chest records are stored on Supabase servers to prevent cheating and preserve progress. If you link your account with Google (Android) or Apple (iOS), the account identifier and email address provided by that sign-in provider are also stored so you can continue on another device."
+    "On first launch an anonymous (guest) account is created silently so you can play without signing in. Using that account's identifier, battle results and records, in-game currency balances (gold, gems), and permanent upgrade, research, module and reward chest records are stored on Supabase servers to prevent cheating and preserve progress. If you link your account with Google (Android) or Apple (iOS), the account identifier, name and email address provided by that sign-in provider are also stored so you can continue on another device."
    ],
    [
     "Notifications",
