@@ -1,0 +1,68 @@
+{
+  "language": "English",
+  "privacy_title": "Japanese Master Privacy Policy",
+  "terms_title": "Japanese Master Terms of Use",
+  "effective": "Effective December 11, 2026",
+  "privacy_intro": "Japanese Master is a JLPT and JPT study app provided by Next Studio. Free learning uses an anonymous Supabase account; email registration is not required.",
+  "privacy": [
+    [
+      "Data we process",
+      "We process an anonymous user identifier, app language, questions assigned to you, selected answers, grading results, study and mock-exam progress, and problem reports you submit. On your device, the app stores language and app preferences."
+    ],
+    [
+      "Subscriptions",
+      "Apple App Store or Google Play processes payment. We do not receive card details. To verify and restore Premium, our server processes the store, product, transaction or purchase token, app-account token, subscription status, expiry, renewal, cancellation and refund events."
+    ],
+    [
+      "Audio, images and permissions",
+      "Listening audio and question images are learning content delivered by the service. The app does not record your microphone, upload your contacts, or access your photos for this service."
+    ],
+    [
+      "Service providers and transfers",
+      "Supabase provides anonymous authentication, database, Edge Functions and content delivery. Apple and Google provide store products, payment, transaction verification and server notifications. Data may be processed outside your country under those providers' safeguards."
+    ],
+    [
+      "Purpose and sharing",
+      "We use data only to provide and secure learning, grade answers, maintain progress, answer problem reports, verify subscriptions, prevent purchase theft and comply with store or legal obligations. We do not sell personal information, show personalized ads or track you across other companies' apps."
+    ],
+    [
+      "Retention and deletion",
+      "Learning records remain while the anonymous account exists. Reinstalling may create a new anonymous identifier. Store-linked billing and audit records may be retained as needed for restoration, fraud prevention and legal obligations. To request access or deletion, email Next Studio with the app name and any identifier available in the app; we will verify the request before acting. Deleting app data does not cancel a store subscription."
+    ],
+    [
+      "Security and choices",
+      "Private explanations and billing records are protected by server access controls. You can change language in the app, manage or cancel a subscription in the store, and use Restore Purchases. Cross-account restoration may require additional confirmation to prevent another person from taking a subscription."
+    ],
+    [
+      "Children, changes and contact",
+      "Japanese Master is a general study service and is not directed to children. We do not knowingly request children's identifying information. We will update this page and its effective date when this policy materially changes. Contact: dhalska2@gmail.com."
+    ]
+  ],
+  "terms_intro": "These terms govern Japanese Master, provided by Next Studio. By using the app, you agree to these terms.",
+  "terms": [
+    [
+      "Service",
+      "Japanese Master provides original JLPT and JPT practice questions, explanations, listening and image content, study history and mock exams. It is not affiliated with or endorsed by the organizations that administer JLPT or JPT, and it does not guarantee an exam result."
+    ],
+    [
+      "Free use and Premium",
+      "Free learning is available with an anonymous account. Premium monthly and three-month plans provide the same Premium features and differ only in duration. The price and currency shown by the App Store or Google Play at purchase apply."
+    ],
+    [
+      "Automatic renewal, cancellation and refunds",
+      "Subscriptions renew automatically unless canceled in your store account within the period stated by the store. The store handles billing, cancellation and refunds. Premium may be revoked after expiry, cancellation, chargeback or refund. Canceling does not delete study records."
+    ],
+    [
+      "Restoration and anonymous accounts",
+      "Use Restore Purchases with the same store account. Reinstalling may create a new anonymous app account. Restoration is completed only after store and server verification, and additional confirmation may be required. A receipt or purchase token alone does not entitle a different person to take ownership."
+    ],
+    [
+      "Acceptable use and content",
+      "Do not attack the service, bypass access controls, automate bulk extraction, redistribute questions, explanations, images or audio, manipulate purchases, or use another person's subscription. Japanese Master content may be used only for personal study unless Next Studio gives written permission."
+    ],
+    [
+      "Availability, liability and law",
+      "Features and content may change, be corrected or be temporarily unavailable. To the extent permitted by law, Next Studio is not liable for indirect loss or guaranteed exam outcomes. These terms are governed by the laws of the Republic of Korea. Contact: dhalska2@gmail.com."
+    ]
+  ]
+}

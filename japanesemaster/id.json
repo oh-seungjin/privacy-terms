@@ -1,0 +1,68 @@
+{
+  "language": "Indonesia",
+  "privacy_title": "Kebijakan Privasi Japanese Master",
+  "terms_title": "Syarat Penggunaan Japanese Master",
+  "effective": "Mulai berlaku pada 11 Desember 2026",
+  "privacy_intro": "Japanese Master merupakan aplikasi belajar JLPT dan JPT yang disediakan oleh Next Studio. Penggunaan fitur pembelajaran gratis tidak memerlukan pendaftaran alamat email; sistem menggunakan akun Supabase anonim.",
+  "terms_intro": "Syarat-syarat ini mengatur penggunaan Japanese Master yang disediakan oleh Next Studio. Dengan menggunakan aplikasi ini, Anda menyetujui seluruh ketentuan yang tercantum dalam syarat penggunaan tersebut.",
+  "privacy": [
+    [
+      "Data yang kami proses",
+      "Kami memproses pengenal pengguna anonim, bahasa aplikasi, pertanyaan yang ditugaskan kepada Anda, jawaban yang dipilih, hasil penilaian, progres belajar serta latihan ujian, dan laporan masalah yang Anda kirimkan. Di perangkat Anda, aplikasi ini menyimpan preferensi bahasa dan pengaturan lainnya."
+    ],
+    [
+      "Langganan",
+      "Pembayaran diproses oleh Apple App Store atau Google Play. Kami tidak menerima detail kartu pembayaran. Untuk memverifikasi dan mengaktifkan kembali layanan Premium, server kami memproses informasi mengenai toko, produk, token transaksi atau pembelian, token akun aplikasi, status langganan, tanggal kedaluwarsa, perpanjangan, pembatalan, serta pengembalian dana."
+    ],
+    [
+      "Audio, gambar, dan izin",
+      "Audio mendengarkan serta gambar pertanyaan merupakan materi pembelajaran yang disediakan oleh layanan ini. Aplikasi tidak merekam mikrofon Anda, mengunggah kontak Anda, maupun mengakses foto Anda untuk keperluan layanan ini."
+    ],
+    [
+      "Penyedia layanan dan transfer data",
+      "Supabase menyediakan sistem autentikasi anonim, basis data, fungsi server, serta pengiriman konten. Apple dan Google menyediakan produk toko, sistem pembayaran, verifikasi transaksi, serta notifikasi server. Data dapat diproses di luar negara Anda dengan mengacu pada langkah-langkah perlindungan yang diterapkan oleh para penyedia tersebut."
+    ],
+    [
+      "Tujuan dan pembagian data",
+      "Kami hanya menggunakan data untuk menyediakan serta mengamankan layanan pembelajaran, mencatat hasil belajar, memantau kemajuan siswa, merespons laporan masalah, memverifikasi keanggotaan berlangganan, mencegah penyalahgunaan transaksi pembelian, serta memenuhi kewajiban hukum maupun persyaratan dari toko aplikasi. Kami tidak menjual informasi pribadi pengguna, tidak menampilkan iklan yang disesuaikan dengan preferensi individu, dan tidak melacak aktivitas pengguna di aplikasi milik perusahaan lain."
+    ],
+    [
+      "Penyimpanan dan penghapusan data",
+      "Catatan aktivitas belajar akan tetap tersimpan selama akun anonim masih aktif. Penginstalan ulang aplikasi dapat menghasilkan identifikasi anonim yang baru. Catatan pembayaran serta log audit yang terkait dengan toko aplikasi mungkin disimpan sesuai kebutuhan untuk tujuan pemulihan data, pencegahan penipuan, dan kepatuhan terhadap ketentuan hukum. Untuk mengajukan permohonan akses atau penghapusan data, silakan kirimkan surel kepada Next Studio dengan menyebutkan nama aplikasi serta identifikasi apa pun yang tersedia di dalamnya; kami akan memverifikasi permohonan tersebut sebelum mengambil tindakan. Menghapus data aplikasi tidak berarti membatalkan langganan yang telah dibeli melalui toko aplikasi."
+    ],
+    [
+      "Keamanan dan pilihan pengguna",
+      "Penjelasan privat serta catatan pembayaran dilindungi melalui mekanisme kontrol akses server. Pengguna dapat mengubah bahasa dalam aplikasi, mengelola atau membatalkan langganan di toko aplikasi, serta menggunakan fitur Restore Purchases. Proses pemulihan data antar akun mungkin memerlukan konfirmasi tambahan guna mencegah pihak lain mengambil alih hak berlangganan milik pengguna."
+    ],
+    [
+      "Anak-anak, perubahan kebijakan dan kontak",
+      "Japanese Master merupakan layanan belajar umum yang tidak ditujukan khusus bagi anak-anak. Kami tidak sengaja meminta informasi identitas dari anak-anak. Apabila terjadi perubahan signifikan terhadap kebijakan ini, halaman tersebut beserta tanggal berlakunya akan kami perbarui. Kontak: dhalska2@gmail.com."
+    ]
+  ],
+  "terms": [
+    [
+      "Layanan",
+      "Japanese Master menyediakan soal latihan asli untuk ujian JLPT dan JPT, beserta penjelasannya, materi audio serta visual, riwayat belajar, dan simulasi ujian. Layanan ini tidak berafiliasi maupun mendapat dukungan resmi dari lembaga penyelenggara ujian JLPT atau JPT, dan tidak menjamin hasil tertentu dalam ujian tersebut."
+    ],
+    [
+      "Penggunaan gratis dan layanan Premium",
+      "Penggunaan layanan secara gratis dapat dilakukan dengan akun anonim. Paket berlangganan bulanan maupun triwulanan untuk layanan Premium memberikan fitur yang sama, hanya saja durasinya berbeda. Harga serta mata uang yang ditampilkan di App Store atau Google Play pada saat pembelianlah yang berlaku."
+    ],
+    [
+      "Perpanjangan otomatis, pembatalan, dan pengembalian dana",
+      "Langganan akan diperpanjang secara otomatis kecuali jika dibatalkan melalui akun toko aplikasi sesuai periode yang ditetapkan. Proses penagihan, pembatalan, serta pengembalian dana diatur oleh pihak toko aplikasi tersebut. Hak akses layanan Premium dapat dicabut setelah masa berlangganan habis, akun dibatalkan, terjadi chargeback, atau dana dikembalikan. Pembatalan langganan tidak akan menghapus catatan aktivitas belajar pengguna."
+    ],
+    [
+      "Pemulihan Akun dan Akun Anonim",
+      "Gunakan fitur Restore Purchases dengan akun toko yang sama. Melakukan instalasi ulang dapat menghasilkan akun aplikasi anonim yang baru. Proses pemulihan hanya akan selesai setelah verifikasi oleh pihak toko dan server; konfirmasi tambahan mungkin diperlukan. Bukti pembelian atau token pembelian saja tidak memberikan hak kepemilikan kepada pihak lain."
+    ],
+    [
+      "Penggunaan yang Diperbolehkan serta Konten",
+      "Dilarang menyerang layanan, mengabaikan kontrol akses, melakukan ekstraksi data secara massal dan otomatis, mendistribusikan ulang pertanyaan, penjelasan, gambar, atau rekaman audio, memanipulasi transaksi pembelian, maupun menggunakan langganan milik orang lain. Konten Japanese Master hanya boleh digunakan untuk keperluan belajar pribadi, kecuali apabila Next Studio memberikan izin tertulis."
+    ],
+    [
+      "Ketersediaan, Tanggung Jawab, dan Hukum yang Berlaku",
+      "Fitur serta konten dapat mengalami perubahan, koreksi, atau sementara tidak tersedia. Sejauh diizinkan oleh hukum, Next Studio tidak bertanggung jawab atas kerugian tidak langsung maupun jaminan hasil ujian tertentu. Ketentuan ini diatur oleh undang-undang Republik Korea. Kontak: dhalska2@gmail.com."
+    ]
+  ]
+}

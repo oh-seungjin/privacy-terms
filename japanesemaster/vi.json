@@ -1,0 +1,68 @@
+{
+  "language": "Tiếng Việt",
+  "privacy_title": "Chính sách Bảo mật của Japanese Master",
+  "terms_title": "Điều khoản Sử dụng của Japanese Master",
+  "effective": "Có hiệu lực từ ngày 11 tháng 12 năm 2026",
+  "privacy_intro": "Japanese Master là ứng dụng học tập JLPT và JPT do Next Studio phát triển. Việc học tập miễn phí được thực hiện thông qua tài khoản Supabase ẩn danh; người dùng không bắt buộc phải đăng ký địa chỉ email.",
+  "terms_intro": "Các điều khoản này quy định về việc sử dụng ứng dụng Japanese Master do Next Studio cung cấp. Bằng cách sử dụng ứng dụng, bạn đã đồng ý tuân thủ các điều khoản này.",
+  "privacy": [
+    [
+      "Dữ liệu chúng tôi xử lý",
+      "Chúng tôi xử lý các thông tin như mã định danh người dùng ẩn danh, ngôn ngữ sử dụng trong ứng dụng, các câu hỏi được giao cho bạn, các câu trả lời đã chọn, kết quả chấm điểm, tiến độ học tập và thực hành thi thử, cùng các báo cáo vấn đề do bạn gửi đến. Trên thiết bị của bạn, ứng dụng sẽ lưu trữ các tùy chọn ngôn ngữ và sở thích sử dụng."
+    ],
+    [
+      "Dịch vụ đăng ký",
+      "Apple App Store hoặc Google Play là đơn vị xử lý thanh toán; chúng tôi không tiếp nhận bất kỳ thông tin chi tiết về thẻ tín dụng nào. Để xác thực và khôi phục quyền sử dụng gói dịch vụ Premium, máy chủ của chúng tôi sẽ xử lý các dữ liệu như mã sản phẩm, mã giao dịch hoặc mã mua hàng, mã định danh tài khoản ứng dụng, trạng thái đăng ký, thời hạn hiệu lực, việc gia hạn, hủy bỏ cũng như các yêu cầu hoàn tiền."
+    ],
+    [
+      "Âm thanh, hình ảnh và quyền truy cập",
+      "Các tệp âm thanh dùng để nghe và hình ảnh minh họa câu hỏi là nội dung học tập do dịch vụ cung cấp. Ứng dụng không ghi lại hoạt động từ micrô của bạn, không tải lên danh bạ liên lạc hay truy cập vào thư viện ảnh cho mục đích sử dụng dịch vụ này."
+    ],
+    [
+      "Các nhà cung cấp dịch vụ và việc chuyển giao dữ liệu",
+      "Supabase hỗ trợ chức năng xác thực ẩn danh, quản lý cơ sở dữ liệu, vận hành các hàm xử lý phía máy chủ và phân phối nội dung. Apple cùng Google cung cấp các sản phẩm trong cửa hàng, dịch vụ thanh toán, xác thực giao dịch cũng như thông báo từ máy chủ. Dữ liệu có thể được xử lý tại những quốc gia ngoài nơi bạn sinh sống, với sự bảo vệ nghiêm ngặt theo tiêu chuẩn của các nhà cung cấp này."
+    ],
+    [
+      "Mục đích và việc chia sẻ dữ liệu",
+      "Chúng tôi chỉ sử dụng dữ liệu nhằm cung cấp và bảo vệ dịch vụ học tập, ghi nhận kết quả học tập, theo dõi tiến độ học viên, giải đáp các khiếu nại, xác thực các gói đăng ký, ngăn chặn hành vi trộm cắp mua hàng cũng như tuân thủ các nghĩa vụ pháp lý hoặc yêu cầu từ các cửa hàng ứng dụng. Chúng tôi không bán thông tin cá nhân, không hiển thị quảng cáo cá nhân hóa và không theo dõi hoạt động của người dùng trên các ứng dụng thuộc sở hữu của các công ty khác."
+    ],
+    [
+      "Thời hạn lưu trữ và xóa dữ liệu",
+      "Các hồ sơ học tập sẽ được giữ lại trong suốt thời gian tài khoản ẩn danh còn tồn tại. Việc cài đặt lại ứng dụng có thể tạo ra một mã định danh ẩn danh mới. Các hồ sơ thanh toán và kiểm toán liên kết với cửa hàng ứng dụng sẽ được lưu giữ theo yêu cầu nhằm mục đích phục hồi dữ liệu, phòng ngừa gian lận và tuân thủ nghĩa vụ pháp lý. Để yêu cầu truy cập hoặc xóa dữ liệu, vui lòng gửi email cho Next Studio kèm tên ứng dụng cùng bất kỳ mã định danh nào có sẵn trong ứng dụng; chúng tôi sẽ xác thực yêu cầu trước khi tiến hành. Việc xóa dữ liệu ứng dụng không đồng nghĩa với việc hủy bỏ gói đăng ký tại cửa hàng."
+    ],
+    [
+      "An ninh và các lựa chọn của người dùng",
+      "Các giải thích riêng tư cùng hồ sơ thanh toán đều được bảo vệ bằng các biện pháp kiểm soát truy cập máy chủ. Người dùng có thể thay đổi ngôn ngữ trong ứng dụng, quản lý hoặc hủy gói đăng ký tại cửa hàng ứng dụng, đồng thời sử dụng tính năng Phục hồi Mua hàng. Việc phục hồi dữ liệu giữa các tài khoản có thể yêu cầu xác nhận bổ sung nhằm ngăn chặn trường hợp người khác chiếm dụng gói đăng ký của mình."
+    ],
+    [
+      "Trẻ em, các thay đổi và cách liên hệ",
+      "Japanese Master là dịch vụ học tập dành cho mọi đối tượng; dịch vụ này không nhắm đến trẻ em. Chúng tôi không cố ý thu thập thông tin nhận dạng của trẻ em. Khi có bất kỳ thay đổi quan trọng nào trong chính sách này, chúng tôi sẽ cập nhật trang nội dung và ngày có hiệu lực tương ứng. Thông tin liên hệ: dhalska2@gmail.com."
+    ]
+  ],
+  "terms": [
+    [
+      "Dịch vụ",
+      "Japanese Master cung cấp các câu hỏi luyện tập JLPT và JPT độc quyền, kèm theo giải thích chi tiết, nội dung nghe và hình ảnh minh họa, lịch sử học tập cùng các bài kiểm tra mô phỏng. Dịch vụ này không có liên kết hay được sự chấp thuận từ các tổ chức quản lý kỳ thi JLPT hay JPT; đồng thời cũng không đảm bảo kết quả thi của người dùng."
+    ],
+    [
+      "Sử dụng miễn phí và gói dịch vụ Premium",
+      "Người dùng có thể học tập miễn phí bằng tài khoản ẩn danh. Các gói dịch vụ Premium hàng tháng và ba tháng đều cung cấp những tính năng tương tự nhau, chỉ khác biệt về thời hạn sử dụng. Mức giá và đơn vị tiền tệ được hiển thị trên App Store hoặc Google Play tại thời điểm mua sẽ là mức áp dụng."
+    ],
+    [
+      "Tự động gia hạn, hủy đăng ký và hoàn tiền",
+      "Các gói đăng ký sẽ tự động gia hạn trừ khi người dùng hủy đăng ký trong khoảng thời gian quy định tại tài khoản cửa hàng tương ứng. Việc thanh toán, hủy đăng ký và hoàn tiền đều do cửa hàng chịu trách nhiệm xử lý. Quyền sử dụng gói Premium có thể bị thu hồi sau khi hết hạn, khi người dùng hủy đăng ký, thực hiện chargeback hoặc nhận hoàn tiền; việc hủy đăng ký cũng không dẫn đến việc xóa các dữ liệu học tập đã lưu."
+    ],
+    [
+      "Khôi phục dữ liệu và các tài khoản ẩn danh",
+      "Vui lòng sử dụng chức năng Khôi phục mua hàng với cùng tài khoản cửa hàng đã dùng trước đó. Việc cài đặt lại ứng dụng có thể dẫn đến việc tạo ra một tài khoản ứng dụng ẩn danh mới. Quá trình khôi phục chỉ được hoàn tất sau khi có sự xác thực từ cả phía cửa hàng và máy chủ; đồng thời có thể yêu cầu thêm các bước xác nhận bổ sung. Chỉ riêng việc sở hữu hóa đơn hoặc mã token mua hàng cũng không đủ cơ sở để một cá nhân khác được coi là chủ sở hữu hợp pháp."
+    ],
+    [
+      "Quy định về cách sử dụng và nội dung",
+      "Người dùng không được phép tấn công hệ thống, vượt qua các biện pháp kiểm soát truy cập, tự động thu thập dữ liệu hàng loạt, phân phối lại các câu hỏi, lời giải thích, hình ảnh hoặc âm thanh; cũng như không được thao túng các giao dịch mua bán hay sử dụng gói đăng ký của người khác. Nội dung thuộc sở hữu của Japanese Master chỉ được phép sử dụng cho mục đích học tập cá nhân, trừ khi Next Studio cấp phép bằng văn bản."
+    ],
+    [
+      "Tính khả dụng, trách nhiệm pháp lý và luật áp dụng",
+      "Các tính năng cũng như nội dung có thể thay đổi, được điều chỉnh hoặc tạm thời không khả dụng. Trong phạm vi cho phép theo quy định pháp luật, Next Studio từ chối mọi trách nhiệm đối với những thiệt hại gián tiếp hoặc việc đảm bảo kết quả thi cử của người dùng. Các điều khoản này được điều chỉnh bởi luật pháp của Cộng hòa Hàn Quốc. Thông tin liên hệ: dhalska2@gmail.com."
+    ]
+  ]
+}
