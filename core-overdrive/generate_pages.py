@@ -5,7 +5,7 @@ from pathlib import Path
 BASE=Path(__file__).resolve().parent
 DATA=json.loads((BASE/'translations.json').read_text(encoding='utf8'))
 LANGS=[('ko','한국어'),('en','English')]
-KINDS=['index','privacy','terms','support','delete-account']
+KINDS=['index','privacy','terms','support','delete-account','probability']
 ROOT='https://oh-seungjin.github.io/privacy-terms/core-overdrive/'
 
 def filename(kind,lang):return kind+('' if lang=='ko' else '-'+lang)+'.html'
