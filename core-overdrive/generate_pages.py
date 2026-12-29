@@ -21,7 +21,7 @@ for lang,label in LANGS:
         if kind=='index':
             body=f'<p class="eyebrow">CORE OVERDRIVE</p><h1>{esc(d["tag"])}</h1><p class="lead">{esc(d["intro"])}</p><div class="cards">'+''.join(f'<a class="card" href="{filename(k,lang)}"><strong>{esc(d["nav"][i])}</strong><span aria-hidden="true">↗</span></a>' for i,k in enumerate(KINDS) if i)+ '</div>'
         else:
-            body=f'<h1>{esc(title)}</h1><p class="date">{esc(d["date"])}</p>'
+            body=f'<h1>{esc(title)}</h1><p class="date">{esc(d.get("date_"+kind,d["date"]))}</p>'
             body+='\n'.join(f'<section><h2>{i+1}. {esc(h)}</h2><p>{rich(p)}</p></section>' for i,(h,p) in enumerate(d[kind]))
         if kind=='privacy':
             body+='<aside><p><a href="https://www.apple.com/legal/privacy/">Apple Privacy</a> · <a href="https://policies.google.com/privacy">Google Privacy</a> · <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy</a> · <a href="https://supabase.com/privacy">Supabase Privacy</a></p></aside>'
