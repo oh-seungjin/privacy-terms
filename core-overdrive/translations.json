@@ -32,7 +32,7 @@
       ],
       [
         "광고·결제·추적",
-        "선택해서 보는 보상형 광고(Google AdMob)를 제공합니다. 전면·배너 광고는 없습니다. AdMob은 IP 주소(대략적 위치), 광고 ID 등 기기 식별자, 광고 상호작용, 진단 정보를 수집해 광고 제공·측정·부정 방지에 사용할 수 있습니다. 동의가 필요한 지역에서는 먼저 동의를 받으며 계정 화면의 ‘광고 개인정보 설정’에서 바꿀 수 있습니다. 인앱 결제는 Google Play(iOS는 App Store)가 처리합니다. iOS에서는 광고 식별자를 사용하기 전에 추적 허용(ATT)을 묻습니다. 허용하지 않아도 기능과 보상은 같습니다. 연락처·사진·카메라·마이크 정보는 수집하지 않습니다. 현재 비공개 테스트 버전에서는 광고 표시와 상품 구매가 꺼져 있습니다. 광고·결제 기능의 코드(SDK)는 앱에 포함되어 있습니다."
+        "선택해서 보는 보상형 광고(Google AdMob)를 제공합니다. 전면·배너 광고는 없습니다. AdMob은 IP 주소(대략적 위치), 광고 ID 등 기기 식별자, 광고 상호작용, 진단 정보를 수집해 광고 제공·측정·부정 방지에 사용할 수 있습니다. 동의가 필요한 지역에서는 먼저 동의를 받으며 계정 화면의 ‘광고 개인정보 설정’에서 바꿀 수 있습니다. 인앱 결제는 Google Play(iOS는 App Store)가 처리합니다. iOS에서는 광고 식별자를 사용하기 전에 추적 허용(ATT)을 묻습니다. 허용하지 않아도 기능과 보상은 같습니다. 연락처·사진·카메라·마이크 정보는 수집하지 않습니다."
       ],
       [
         "제공업체와 국외 처리",
@@ -167,7 +167,7 @@
         "확률을 바꾸면 적용 전에 게임과 이 페이지에 알립니다."
       ]
     ],
-    "date_privacy": "시행일: 2026년 12월 30일"
+    "date_privacy": "시행일: 2027년 1월 1일"
   },
   "en": {
     "nav": [
@@ -202,7 +202,7 @@
       ],
       [
         "Ads, payments and tracking",
-        "The app offers optional rewarded ads (Google AdMob); there are no interstitial or banner ads. AdMob may collect IP address (approximate location), advertising ID and other device identifiers, ad interactions and diagnostics to deliver and measure ads and prevent fraud. Where consent is required we ask first, and you can change it under Account > Ad privacy settings. In-app purchases are processed by Google Play (App Store on iOS). On iOS we ask for permission to track (ATT) before using the advertising identifier; features and rewards are the same if you decline. We do not collect contacts, photos, camera or microphone data. In the current closed-test version ads and purchases are turned off, although the SDKs are included in the app."
+        "The app offers optional rewarded ads (Google AdMob); there are no interstitial or banner ads. AdMob may collect IP address (approximate location), advertising ID and other device identifiers, ad interactions and diagnostics to deliver and measure ads and prevent fraud. Where consent is required we ask first, and you can change it under Account > Ad privacy settings. In-app purchases are processed by Google Play (App Store on iOS). On iOS we ask for permission to track (ATT) before using the advertising identifier; features and rewards are the same if you decline. We do not collect contacts, photos, camera or microphone data."
       ],
       [
         "Providers and international processing",
@@ -337,6 +337,6 @@
         "We announce any rate change in the game and on this page before it applies."
       ]
     ],
-    "date_privacy": "Effective date: December 30, 2026"
+    "date_privacy": "Effective date: January 1, 2027"
   }
 }
